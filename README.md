@@ -1,5 +1,7 @@
 # singularity_blog_post
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/singularity_blog_post/).
+
 ## Abstract
 
 I am a reseacher that tries to predict
